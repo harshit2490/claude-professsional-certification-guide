@@ -28,29 +28,6 @@ graph LR
     H --> I["🎓 Certification Exam"]
 ```
 
-<a id="about-exam"></a>
-
-### About the Exam
-
-| | |
-| - | - |
-| **Format** | Realistic **production scenarios** that need **analysis and trade-off judgment, not recall**, anchored to Claude (not generic LLM ops) |
-| **Domains** | 8, one per course module below |
-| **Who it's for** | Senior/staff engineers, platform and SRE engineers, solutions engineers who own Claude systems in production |
-| **Prerequisite** | Developer – Foundations recommended (not required); Foundations-level knowledge is assumed |
-
-**What it validates.** You can:
-1. Orchestrate durable multi-agent systems and evolve architectures from production evidence
-2. Keep high-volume integrations and retrieval pipelines reliable through failures, migrations and model changes
-3. Instrument Claude systems and monitor for regressions, drift and cost anomalies
-4. Isolate the cause of complex multi-agent failures and lead incident response
-5. Build evaluation systems, calibrate LLM-as-judge evaluators, and gate releases on them
-6. Reduce cost and latency at fleet scale without sacrificing quality
-7. Defend tool-using agents with layered guardrails, prompt-injection defenses and least-privilege identity
-8. Choose the patterns and controls for operating fleets of coding agents
-
-**Course learning objectives.** By the end you can: send an API request, choose a model and build the agent loop by hand · make tool use reliable, responsive and cheaper · delegate to subagents that finish on time and report back clearly · package procedures as Skills and share them · steer, configure, automate and verify long Claude Code sessions, with hooks for rules that can't be skipped · choose the settings for a Claude Enterprise rollout (structure, identity, access, governance, spend, visibility) · prepare a team to work with agents as teammates.
-
 <a id="all-modules"></a>
 
 ### Module-by-Module Breakdown
@@ -65,8 +42,6 @@ graph LR
 | **M6** | [Advanced Debugging & Incident Response](#module-6) | 40 min | Alert and escalation triage with Claude, incident postmortems |
 | **M7** | [Agent Fleet Operations for Software Delivery](#module-7) | 52 min | Parallel sessions, feedback loops, AI PR review, GitHub Actions, scheduled and headless runs, governance |
 | **M8** | [Cost & Latency Optimization at Scale](#module-8) | 58 min | Model and effort choice, thinking, cutting tool-heavy cost, parallel tool calls, streaming tool calls |
-
-> 🎬 = video lesson with an article version · 📄 = article lesson. Each module ends with a **Module Review** chapter: my exam-prep summary plus the course's study questions and extra resources for that exam domain (not a course lesson).
 
 ---
 
